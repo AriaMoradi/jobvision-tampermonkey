@@ -2,6 +2,8 @@
 
 A Tampermonkey userscript that enhances job browsing experience on Jobvision.ir by adding keyboard navigation and automation features.
 
+**Important Notice:** This script was created at a specific point in time and may break at any time due to changes made to the original Jobvision.ir website. Website updates, layout changes, or modifications to the underlying HTML structure could cause the script to malfunction or stop working entirely.
+
 ## Features
 
 🎯 **Smart Navigation**
